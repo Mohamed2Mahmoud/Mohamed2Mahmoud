@@ -29,7 +29,7 @@ I'm a Computer Engineering graduate from the Arab Academy for Science, Technolog
 
 ### 📫 Connect With Me
 * **Email:** [mohamed.m.ismail.03@gmail.com](mailto:mohamed.m.ismail.03@gmail.com)
-* **LinkedIn:** [Mohamed Ismail](https://www.linkedin.com/in/mohamed-ismail1/))
+* **LinkedIn:** [Mohamed Ismail](https://www.linkedin.com/in/mohamed-ismail1/)
 * **GitHub:** [@Mohamed2Mahmoud](https://github.com/Mohamed2Mahmoud)
 
 ---
